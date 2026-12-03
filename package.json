@@ -1,0 +1,102 @@
+{
+  "name": "wanshou-pets",
+  "version": "1.0.3",
+  "description": "万兽宠物 · 随机掉落桌面宠物",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "web": "python -m http.server 8765 --bind 127.0.0.1",
+    "shot": "electron . --shot",
+    "dist": "electron-builder --win nsis zip",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win nsis zip"
+  },
+  "keywords": [],
+  "author": "万兽宠物",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.wanshou.pets",
+    "productName": "WanShouPets",
+    "asar": true,
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "index.html",
+      "styles.css",
+      "src/**/*",
+      "assets/**/*",
+      "electron/**/*",
+      "build/icon.ico"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "WanShouPets-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "万兽宠物",
+      "installerLanguages": [
+        "zh_CN"
+      ],
+      "language": "2052"
+    },
+    "mac": {
+      "category": "public.app-category.entertainment",
+      "icon": "build/icon.icns",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "WanShouPets-${version}-mac-${arch}.${ext}",
+      "darkModeSupport": false,
+      "extendInfo": {
+        "NSHighResolutionCapable": true,
+        "LSApplicationCategoryType": "public.app-category.entertainment"
+      }
+    },
+    "dmg": {
+      "title": "万兽宠物",
+      "window": {
+        "width": 540,
+        "height": 380
+      }
+    }
+  }
+}

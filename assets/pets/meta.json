@@ -1,0 +1,66 @@
+{
+  "canvas": 256,
+  "feetY": 248,
+  "pets": [
+    {
+      "id": "huxiaod",
+      "name": "狐小D",
+      "rarity": "rare",
+      "img": "assets/pets/huxiaod.png"
+    },
+    {
+      "id": "tianxixi",
+      "name": "天汐犀",
+      "rarity": "uncommon",
+      "img": "assets/pets/tianxixi.png"
+    },
+    {
+      "id": "guaikazhu",
+      "name": "怪咖猪",
+      "rarity": "common",
+      "img": "assets/pets/guaikazhu.png"
+    },
+    {
+      "id": "xunxunhu",
+      "name": "迅迅虎",
+      "rarity": "common",
+      "img": "assets/pets/xunxunhu.png"
+    },
+    {
+      "id": "liulangxiong",
+      "name": "流浪熊",
+      "rarity": "uncommon",
+      "img": "assets/pets/liulangxiong.png"
+    },
+    {
+      "id": "shuangbaxing",
+      "name": "霜霸猩",
+      "rarity": "common",
+      "img": "assets/pets/shuangbaxing.png"
+    },
+    {
+      "id": "yexinlang",
+      "name": "野心狼",
+      "rarity": "uncommon",
+      "img": "assets/pets/yexinlang.png"
+    },
+    {
+      "id": "shenshishi",
+      "name": "绅士狮",
+      "rarity": "legendary",
+      "img": "assets/pets/shenshishi.png"
+    },
+    {
+      "id": "renzhenxiong",
+      "name": "认真熊",
+      "rarity": "rare",
+      "img": "assets/pets/renzhenxiong.png"
+    },
+    {
+      "id": "chongbaishu",
+      "name": "崇拜鼠",
+      "rarity": "common",
+      "img": "assets/pets/chongbaishu.png"
+    }
+  ]
+}

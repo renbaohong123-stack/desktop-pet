@@ -1,0 +1,15 @@
+node_modules/
+pkg/
+pkg-tmp*/
+pkg-new/
+pkg-mac/
+release/
+release-*/
+dist/
+dist2/
+dist3/
+.old/
+tools/
+*.log
+*.zip
+.DS_Store
